@@ -10,7 +10,7 @@
 <meta property="og:description" content="Yukingizning ishonchli logistikasi va huquqiy xavfsizligi.">
 <meta property="og:image" content="img/logo-day.webp">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#2f6db5">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -31,7 +31,7 @@
 
 /* ---------- Tokens ---------- */
 :root{
-  --white:#fff; --ink:#111; --gold:#e3a927; --gold-deep:#b27c0e; --giant:#e9e9e9; --band:#2f6db5; --band-deep:#245a99;
+  --white:#fff; --ink:#111; --gold:#e3a927; --gold-deep:#b27c0e; --giant:#e9e9e9; --band:#2f6bb5; --band-deep:#245a99;
   --u:min(calc(100vw / 1440), calc(100vh / 960));
   --display:"Anton", Impact, "Arial Narrow", sans-serif;
   --body:"Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -140,7 +140,7 @@ section.sec{padding:clamp(72px,10vw,150px) 0;border-top:1px solid var(--line)}
 
 .about-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,6vw,96px);align-items:end}
 .about-grid .lede + .lede{margin-top:16px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(56px,7vw,100px);border-top:1px solid var(--line)}
+.stats{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;margin-top:clamp(56px,7vw,100px);border-top:1px solid var(--line)}
 .stat{padding:28px 24px 0 0;border-right:1px solid var(--line)}
 .stat + .stat{padding-left:24px}
 .stat:last-child{border-right:0}
@@ -204,7 +204,7 @@ footer.ft{background:var(--band-deep);color:#fff;padding:clamp(56px,7vw,96px) 0 
   .ft-top > div:first-child{grid-column:1 / -1}
 }
 @media (max-width:560px){
-  .stats{grid-template-columns:1fr}
+  .stats{grid-auto-flow:row;grid-template-columns:1fr}
   .stat,.stat + .stat{padding:22px 0;border-right:0;border-bottom:1px solid var(--line)}
   .steps{grid-template-columns:1fr}
   .route{grid-template-columns:40px 1fr}
@@ -236,7 +236,7 @@ footer.ft{background:var(--band-deep);color:#fff;padding:clamp(56px,7vw,96px) 0 
 
   <div class="scene" id="scene">
     <video id="clip" muted playsinline preload="auto" disablepictureinpicture disableremoteplayback tabindex="-1" aria-hidden="true"
-      poster="media/poster.jpg?v=2"></video>
+      poster="media/poster.jpg?v=3"></video>
     <div class="giant" id="giant" aria-hidden="true"><span data-i18n="giant">Xizmatlarimiz</span></div>
     <div class="readout" id="readout" aria-hidden="true"><span id="kmh">00</span> <span data-i18n="kmh">KM/SOAT</span></div>
     <div class="hint" id="hint" aria-hidden="true"><span data-i18n="hint">Pastga aylantiring</span><i></i></div>
@@ -413,8 +413,8 @@ footer.ft{background:var(--band-deep);color:#fff;padding:clamp(56px,7vw,96px) 0 
    CONFIG: edit company facts here
    ========================================================= */
 const CONFIG = {
-  video1080: "media/hero-1080.mp4?v=2",
-  video720:  "media/hero-720.mp4?v=2",
+  video1080: "media/hero-1080.mp4?v=3",
+  video720:  "media/hero-720.mp4?v=3",
   // Real figures go here (null shows "—"). Example: years: "8+"
   stats: { years: null, cargo: null, partners: "34+" },
   // Where the contact form posts JSON. Empty = opens the visitor's e-mail app addressed to info@uzll.uz
@@ -582,7 +582,7 @@ function setLang(l){
 $$("[data-lang]").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
 
 // stats
-$$("[data-stat]").forEach(el => { const v = CONFIG.stats[el.dataset.stat]; el.textContent = v == null ? "—" : v; });
+$$("[data-stat]").forEach(el => { const v = CONFIG.stats[el.dataset.stat]; el.textContent = v == null ? "" : v; if (v == null) el.closest(".stat").hidden = true; });
 $("#yr").textContent = new Date().getFullYear();
 
 /* =========================================================
@@ -597,7 +597,7 @@ addEventListener("keydown", e => { if (e.key === "Escape") openMenu(false); });
 /* =========================================================
    Scroll-driven hero
    ========================================================= */
-const A = 2.4;                 // viewports for the clip
+let A = 2.4;                 // viewports for the clip
 const track = $("#track"), scene = $("#scene"), video = $("#clip");
 const giant = $("#giant"), strip = $("#strip"), readout = $("#readout"), kmhEl = $("#kmh"), hint = $("#hint");
 const cards = $$(".card");
@@ -613,6 +613,7 @@ function layout(){
   vw = document.documentElement.clientWidth;
   vh = scene.clientHeight || innerHeight;
   phone = PHONE_MQ.matches || vw <= vh;
+  A = phone ? 1.6 : 2.4;
   let w, h, left, top;
   if (!phone){
     const s = Math.max(vw / 1920, vh / 1080);
@@ -620,7 +621,7 @@ function layout(){
   } else {
     w = 1.55 * vw; h = w * 9 / 16;
     left = vw / 2 - 0.40 * w;
-    top = 0.36 * vh - 0.448 * h;
+    top = 0.44 * vh - 0.448 * h;
   }
   video.style.width = w + "px"; video.style.height = h + "px";
   video.style.transform = `translate3d(${left}px,${top}px,0)`;
