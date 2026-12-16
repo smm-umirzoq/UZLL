@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="uz" data-theme="auto">
+<html lang="uz" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -10,7 +10,7 @@
 <meta property="og:description" content="Yukingizning ishonchli logistikasi va huquqiy xavfsizligi.">
 <meta property="og:image" content="img/logo-day.webp">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#2f6db5">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -31,7 +31,7 @@
 
 /* ---------- Tokens ---------- */
 :root{
-  --white:#fff; --ink:#111; --gold:#e3a927; --gold-deep:#b27c0e; --giant:#e9e9e9;
+  --white:#fff; --ink:#111; --gold:#e3a927; --gold-deep:#b27c0e; --giant:#e9e9e9; --band:#2f6db5; --band-deep:#245a99;
   --u:min(calc(100vw / 1440), calc(100vh / 960));
   --display:"Anton", Impact, "Arial Narrow", sans-serif;
   --body:"Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -72,7 +72,7 @@ img{display:block;max-width:100%}
 .icon-btn svg{width:18px;height:18px}
 
 .scene{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;
-  background:linear-gradient(#fff 0, #fff var(--line-px,85%), #111 var(--line-px,85%), #111 100%)}
+  background:linear-gradient(#fff 0, #fff var(--line-px,85%), var(--band) var(--line-px,85%), var(--band) 100%)}
 #clip{position:absolute;left:0;top:0;width:1920px;height:1080px;max-width:none;object-fit:fill;pointer-events:none;background:transparent}
 .giant{position:absolute;left:0;bottom:calc(100% - var(--edge-px,50%));font-family:var(--display);font-size:calc(330*var(--u));line-height:.8;color:var(--giant);white-space:nowrap;mix-blend-mode:darken;will-change:transform;transform:translate3d(100vw,0,0);pointer-events:none;text-transform:uppercase}
 .readout{position:absolute;left:calc(26*var(--u));top:calc(52*var(--u));font-family:var(--mono);font-size:calc(10.5*var(--u));letter-spacing:.04em;color:var(--ink);opacity:var(--ph,0);transition:opacity .5s ease;z-index:5;font-variant-numeric:tabular-nums}
@@ -85,9 +85,9 @@ img{display:block;max-width:100%}
 .lead h2{font-family:var(--display);font-weight:400;font-size:calc(64*var(--u));line-height:.98;text-transform:uppercase;white-space:nowrap;letter-spacing:.005em}
 .lead h2 span{display:block}
 .lead h2 .g{color:var(--gold)}
-.lead .cols{width:calc(250*var(--u));display:flex;flex-direction:column;gap:calc(14*var(--u));font-size:calc(12*var(--u));line-height:1.5;color:rgba(255,255,255,.62);padding-top:calc(6*var(--u))}
+.lead .cols{width:calc(250*var(--u));display:flex;flex-direction:column;gap:calc(14*var(--u));font-size:calc(12*var(--u));line-height:1.5;color:rgba(255,255,255,.85);padding-top:calc(6*var(--u))}
 .cards{display:flex;flex:none}
-.card{width:calc(270*var(--u));padding:0 calc(30*var(--u));border-left:1px solid rgba(255,255,255,.12);flex:none;--s:-40%}
+.card{width:calc(270*var(--u));padding:0 calc(30*var(--u));border-left:1px solid rgba(255,255,255,.25);flex:none;--s:-40%}
 .card:first-child{border-left:0}
 .card svg{width:calc(38*var(--u));height:calc(38*var(--u));stroke:#fff;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;margin-bottom:calc(22*var(--u));opacity:clamp(0, calc((var(--sn) + .2) * 2), 1)}
 .card h3,.card p{background:linear-gradient(90deg,#fff calc(var(--s) - 34%),var(--gold) calc(var(--s) - 6%),transparent calc(var(--s) + 26%));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
@@ -95,7 +95,7 @@ img{display:block;max-width:100%}
 .card p{font-size:calc(12.4*var(--u));line-height:1.5}
 :lang(ru) .card h3{font-size:calc(22*var(--u))}
 .pill{position:absolute;left:50%;bottom:calc(36*var(--u));transform:translate(-50%,calc((1 - var(--ph,0)) * 24px));opacity:var(--ph,0);transition:opacity .6s ease,transform .6s ease;border:1px solid rgba(255,255,255,.7);border-radius:999px;padding:calc(10*var(--u)) calc(22*var(--u));font-size:max(calc(10*var(--u)),11px);font-weight:500;text-transform:uppercase;letter-spacing:.1em;color:#fff;white-space:nowrap;min-height:36px;display:inline-flex;align-items:center}
-.pill:hover{background:#fff;color:#111}
+.pill:hover{background:#fff;color:var(--band)}
 
 @media (max-width:767px), (orientation:portrait){
   .nav{padding:16px 20px 0}
@@ -117,7 +117,7 @@ img{display:block;max-width:100%}
 .readout.under-nav{visibility:hidden}
 
 /* ---------- Menu overlay ---------- */
-.menu{position:fixed;inset:0;z-index:100;background:#111;color:#fff;display:flex;flex-direction:column;padding:28px clamp(20px,4vw,56px);transform:translateY(-100%);transition:transform .55s cubic-bezier(.7,0,.2,1);visibility:hidden}
+.menu{position:fixed;inset:0;z-index:100;background:var(--band-deep);color:#fff;display:flex;flex-direction:column;padding:28px clamp(20px,4vw,56px);transform:translateY(-100%);transition:transform .55s cubic-bezier(.7,0,.2,1);visibility:hidden}
 .menu.open{transform:none;visibility:visible}
 .menu .top{display:flex;justify-content:space-between;align-items:center}
 .menu .top img{height:64px;width:auto}
@@ -185,14 +185,14 @@ form.cf{background:var(--soft);border:1px solid var(--line);border-radius:20px;p
 .cf .note{font-size:12px;color:var(--muted)}
 .cf .status{font-size:14px;font-weight:500;min-height:1.5em}
 
-footer.ft{background:#111;color:#fff;padding:clamp(56px,7vw,96px) 0 32px}
+footer.ft{background:var(--band-deep);color:#fff;padding:clamp(56px,7vw,96px) 0 32px}
 .ft-top{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px}
 .ft-logo{width:min(240px,70%);height:auto}
-.ft p.tag{color:rgba(255,255,255,.6);font-size:14px;margin-top:14px;max-width:32ch}
-.ft h4{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,.45);font-weight:600;margin-bottom:16px}
+.ft p.tag{color:rgba(255,255,255,.82);font-size:14px;margin-top:14px;max-width:32ch}
+.ft h4{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,.7);font-weight:600;margin-bottom:16px}
 .ft ul{list-style:none;display:flex;flex-direction:column;gap:10px;font-size:15px}
 .ft ul a:hover{color:var(--gold)}
-.ft-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;border-top:1px solid rgba(255,255,255,.12);margin-top:56px;padding-top:24px;font-size:13px;color:rgba(255,255,255,.5)}
+.ft-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;border-top:1px solid rgba(255,255,255,.25);margin-top:56px;padding-top:24px;font-size:13px;color:rgba(255,255,255,.75)}
 .ft-bottom .ctrl{display:flex;gap:16px;align-items:center}
 .ft-bottom button{background:none;border:0;color:inherit;cursor:pointer;text-transform:uppercase;letter-spacing:.1em;font-size:12px}
 .ft-bottom button[aria-pressed="true"]{color:#fff}
@@ -538,12 +538,12 @@ const REC = params.get("rec") === "1";
    ========================================================= */
 const root = document.documentElement;
 function applyTheme(t){ root.setAttribute("data-theme", t); }
-applyTheme(store.get("uzll-theme") || "auto");
+applyTheme(store.get("uzll-theme2") || "light");
 $$("[data-theme-toggle]").forEach(b => b.addEventListener("click", () => {
   const cur = root.getAttribute("data-theme");
   const isDark = cur === "dark" || (cur === "auto" && matchMedia("(prefers-color-scheme: dark)").matches);
   const next = isDark ? "light" : "dark";
-  applyTheme(next); store.set("uzll-theme", next);
+  applyTheme(next); store.set("uzll-theme2", next);
 }));
 
 /* =========================================================
