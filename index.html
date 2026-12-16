@@ -455,7 +455,7 @@ uz:{
   "contact.label":"Aloqa","contact.title":"Yukingizni <em>biz bilan</em> joʻnating",
   "contact.phone":"Telefon","contact.email":"E-pochta","contact.addr":"Manzil","contact.addrv":"Toshkent sh., Olmazor tumani, Sebzor koʻchasi, 18-uy",
   "f.name":"Ismingiz","f.phone":"Telefon raqamingiz","f.service":"Xizmat turi","f.msg":"Xabar","f.msgph":"Yuk turi, ogʻirligi, qayerdan va qayerga…",
-  "f.send":"Yuborish","f.note":"Maʼlumotlaringiz faqat siz bilan bogʻlanish uchun ishlatiladi.","f.ok":"Rahmat! Tez orada siz bilan bogʻlanamiz.","f.err":"Ism va telefon raqamini kiriting.","f.fail":"Yuborib boʻlmadi. Iltimos, qoʻngʻiroq qiling: +998 77 401 55 51","f.mail":"E-pochta ilovasi ochildi. Xatni yuborishni unutmang.","f.tg":"Telegram ochildi. Ariza matni nusxalandi: chatga joylab, yuboring.","f.other":"Boshqa",
+  "f.send":"Yuborish","f.note":"Maʼlumotlaringiz faqat siz bilan bogʻlanish uchun ishlatiladi.","f.ok":"Rahmat! Tez orada siz bilan bogʻlanamiz.","f.err":"Ism va telefon raqamini kiriting.","f.fail":"Yuborib boʻlmadi. Iltimos, qoʻngʻiroq qiling: +998 77 401 55 51","f.mail":"E-pochta ilovasi ochildi. Xatni yuborishni unutmang.","f.tg":"Telegram ochildi. Ariza matni chatga yozib qo'yildi, faqat “Yuborish”ni bosing.","f.other":"Boshqa",
   "ft.tag":"Yukingizning ishonchli logistikasi va huquqiy xavfsizligi.","ft.menu":"Menyu","ft.services":"Xizmatlar","ft.contacts":"Aloqa","ft.rights":"Barcha huquqlar himoyalangan.","ft.theme":"Kun / Tun",
   "m.services":"Xizmatlar","m.about":"Biz haqimizda","m.routes":"Yoʻnalishlar","m.process":"Qanday ishlaymiz","m.contact":"Aloqa","m.close":"Yopish"
 },
@@ -485,7 +485,7 @@ ru:{
   "contact.label":"Контакты","contact.title":"Отправьте груз <em>вместе с нами</em>",
   "contact.phone":"Телефон","contact.email":"E-mail","contact.addr":"Адрес","contact.addrv":"г. Ташкент, Алмазарский район, ул. Себзор, 18",
   "f.name":"Ваше имя","f.phone":"Номер телефона","f.service":"Услуга","f.msg":"Сообщение","f.msgph":"Тип груза, вес, откуда и куда…",
-  "f.send":"Отправить","f.note":"Ваши данные используются только для связи с вами.","f.ok":"Спасибо! Мы скоро свяжемся с вами.","f.err":"Укажите имя и номер телефона.","f.fail":"Не удалось отправить. Позвоните нам: +998 77 401 55 51","f.mail":"Открылось почтовое приложение. Не забудьте отправить письмо.","f.tg":"Открылся Telegram. Текст заявки скопирован: вставьте его в чат и отправьте.","f.other":"Другое",
+  "f.send":"Отправить","f.note":"Ваши данные используются только для связи с вами.","f.ok":"Спасибо! Мы скоро свяжемся с вами.","f.err":"Укажите имя и номер телефона.","f.fail":"Не удалось отправить. Позвоните нам: +998 77 401 55 51","f.mail":"Открылось почтовое приложение. Не забудьте отправить письмо.","f.tg":"Открылся Telegram. Текст заявки уже в чате, просто нажмите «Отправить».","f.other":"Другое",
   "ft.tag":"Надёжная логистика и юридическая защита вашего груза.","ft.menu":"Меню","ft.services":"Услуги","ft.contacts":"Контакты","ft.rights":"Все права защищены.","ft.theme":"День / Ночь",
   "m.services":"Услуги","m.about":"О компании","m.routes":"Направления","m.process":"Как мы работаем","m.contact":"Контакты","m.close":"Закрыть"
 },
@@ -515,7 +515,7 @@ en:{
   "contact.label":"Contact","contact.title":"Ship your cargo <em>with us</em>",
   "contact.phone":"Phone","contact.email":"Email","contact.addr":"Address","contact.addrv":"18 Sebzor St, Olmazor district, Tashkent, Uzbekistan",
   "f.name":"Your name","f.phone":"Phone number","f.service":"Service","f.msg":"Message","f.msgph":"Cargo type, weight, from where to where…",
-  "f.send":"Send","f.note":"Your details are used only to contact you.","f.ok":"Thank you! We'll get back to you shortly.","f.err":"Please enter your name and phone number.","f.fail":"Couldn't send. Please call us: +998 77 401 55 51","f.mail":"Your email app has opened. Don't forget to send the message.","f.tg":"Telegram has opened. Your request is copied: paste it into the chat and send.","f.other":"Other",
+  "f.send":"Send","f.note":"Your details are used only to contact you.","f.ok":"Thank you! We'll get back to you shortly.","f.err":"Please enter your name and phone number.","f.fail":"Couldn't send. Please call us: +998 77 401 55 51","f.mail":"Your email app has opened. Don't forget to send the message.","f.tg":"Telegram has opened with your request typed in. Just press Send.","f.other":"Other",
   "ft.tag":"Reliable logistics and legal security for your cargo.","ft.menu":"Menu","ft.services":"Services","ft.contacts":"Contact","ft.rights":"All rights reserved.","ft.theme":"Day / Night",
   "m.services":"Services","m.about":"About us","m.routes":"Routes","m.process":"How we work","m.contact":"Contact","m.close":"Close"
 }};
@@ -737,8 +737,9 @@ $("#cf").addEventListener("submit", async e => {
     const L = { uz:["Yangi ariza","Ism","Telefon","Xizmat","Izoh"], ru:["Новая заявка","Имя","Телефон","Услуга","Комментарий"], en:["New request","Name","Phone","Service","Message"] }[LANG] || ["Yangi ariza","Ism","Telefon","Xizmat","Izoh"];
     const text = `${L[0]} (uzll)\n${L[1]}: ${data.name}\n${L[2]}: ${data.phone}\n${L[3]}: ${data.service || "-"}` + (data.message && data.message.trim() ? `\n${L[4]}: ${data.message.trim()}` : "");
     try { navigator.clipboard && navigator.clipboard.writeText(text).catch(()=>{}); } catch(_){}
-    const w = window.open(`https://t.me/${CONFIG.telegram}`, "_blank");
-    if (w) w.opener = null; else location.href = `https://t.me/${CONFIG.telegram}`;
+    const tg = `https://t.me/${CONFIG.telegram}?text=${encodeURIComponent(text)}`;
+    const w = window.open(tg, "_blank");
+    if (w) w.opener = null; else location.href = tg;
     st.textContent = d["f.tg"];
   }
 });
