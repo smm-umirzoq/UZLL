@@ -1,0 +1,732 @@
+<!doctype html>
+<html lang="uz" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UZ LEGAL LOGISTIC: yukingizning ishonchli logistikasi</title>
+<meta name="claude:search" content="Website for a Tashkent freight and customs company with a scroll-driven hero where a container handler loads a truck. Visitors read about road, rail and air freight, customs clearance and legal advice, see routes and send an enquiry. White and black layout with gold accents, in Uzbek, Russian and English.">
+<meta name="description" content="Xalqaro avtomobil, temir yoʻl va avia yuk tashuvlari, bojxona rasmiylashtiruvi va huquqiy maslahat. Toshkent.">
+<meta property="og:title" content="UZ LEGAL LOGISTIC">
+<meta property="og:description" content="Yukingizning ishonchli logistikasi va huquqiy xavfsizligi.">
+<meta property="og:image" content="img/logo-day.webp">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#111111">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"UZ LEGAL LOGISTIC","url":"https://uzll.uz/","logo":"https://uzll.uz/img/logo-day.webp","email":"info@uzll.uz","telephone":"+998998433668","address":{"@type":"PostalAddress","streetAddress":"Sebzor koʻchasi, 18","addressLocality":"Toshkent","addressRegion":"Olmazor tumani","addressCountry":"UZ"},"sameAs":["https://t.me/Uzlegallogistics","https://www.instagram.com/uzlegallogistics/"]}
+</script>
+<style>
+/* ---------- Fonts (self-hosted) ---------- */
+@font-face{font-family:"Anton";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/anton-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Anton";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/anton-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+/* Anton has no Cyrillic: Oswald covers Russian headlines */
+@font-face{font-family:"Anton";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/oswald-cyrillic-wght-normal.woff2) format("woff2");font-variation-settings:"wght" 640;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Archivo";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/archivo-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Archivo";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/archivo-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Archivo";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/inter-cyrillic-wght-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/jetbrains-mono-cyrillic-400-normal.woff2) format("woff2");unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1}
+
+/* ---------- Tokens ---------- */
+:root{
+  --white:#fff; --ink:#111; --gold:#e3a927; --gold-deep:#b27c0e; --giant:#e9e9e9;
+  --u:min(calc(100vw / 1440), calc(100vh / 960));
+  --display:"Anton", Impact, "Arial Narrow", sans-serif;
+  --body:"Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
+  /* themed page tokens (sections below the hero) */
+  --bg:#ffffff; --fg:#111111; --muted:#5c5c5c; --line:#e4e4e4; --soft:#f5f5f3; --accent:var(--gold-deep); --field:#fff;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#0e0e0e; --fg:#f2f2f2; --muted:#9a9a9a; --line:#262626; --soft:#161616; --accent:var(--gold); --field:#141414; color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0e0e0e; --fg:#f2f2f2; --muted:#9a9a9a; --line:#262626; --soft:#161616; --accent:var(--gold); --field:#141414; color-scheme:dark}
+@media (max-width:767px), (orientation:portrait){
+  :root{--u:min(calc(100vw / 430), 1.4px)}
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:auto}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.5;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+img{display:block;max-width:100%}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- Hero track ---------- */
+.track{position:relative;background:#fff;height:440vh}
+.nav{position:absolute;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:calc(22*var(--u)) calc(40*var(--u)) 0;color:var(--ink)}
+.nav .logo{display:flex;align-items:center}
+.nav .logo img{height:max(calc(78*var(--u)),56px);width:auto;mix-blend-mode:multiply}
+.nav .right{display:flex;align-items:center;gap:calc(30*var(--u));font-weight:500;font-size:max(calc(10*var(--u)),11px);text-transform:uppercase;letter-spacing:.1em}
+.nav .right a,.nav .right button{background:none;border:0;cursor:pointer;text-transform:inherit;letter-spacing:inherit;font-weight:inherit;font-size:inherit}
+.nav .right a:hover,.nav .right button:hover{color:var(--gold-deep)}
+.langs{display:flex;gap:2px}
+.langs button{padding:4px 6px;border-radius:999px;opacity:.45}
+.langs button[aria-pressed="true"]{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.outline-pill{border:1px solid currentColor !important;border-radius:999px;padding:calc(10*var(--u)) calc(18*var(--u)) !important;min-height:36px;display:inline-flex;align-items:center}
+.icon-btn{width:34px;height:34px;display:inline-grid;place-items:center;border-radius:999px}
+.icon-btn svg{width:18px;height:18px}
+
+.scene{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;
+  background:linear-gradient(#fff 0, #fff var(--line-px,85%), #111 var(--line-px,85%), #111 100%)}
+#clip{position:absolute;left:0;top:0;width:1920px;height:1080px;max-width:none;object-fit:fill;pointer-events:none;background:transparent}
+.giant{position:absolute;left:0;bottom:calc(100% - var(--edge-px,50%));font-family:var(--display);font-size:calc(330*var(--u));line-height:.8;color:var(--giant);white-space:nowrap;mix-blend-mode:darken;will-change:transform;transform:translate3d(100vw,0,0);pointer-events:none;text-transform:uppercase}
+.readout{position:absolute;left:calc(26*var(--u));top:calc(52*var(--u));font-family:var(--mono);font-size:calc(10.5*var(--u));letter-spacing:.04em;color:var(--ink);opacity:var(--ph,0);transition:opacity .5s ease;z-index:5;font-variant-numeric:tabular-nums}
+.hint{position:absolute;left:50%;bottom:calc(28*var(--u));transform:translateX(-50%);font-size:max(calc(10*var(--u)),11px);text-transform:uppercase;letter-spacing:.14em;color:#fff;display:flex;flex-direction:column;align-items:center;gap:8px;transition:opacity .4s;z-index:4}
+.hint i{display:block;width:1px;height:28px;background:linear-gradient(#fff,transparent);animation:drip 1.6s ease-in-out infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.band{position:absolute;left:0;right:0;top:var(--edge-px,50%);bottom:0;color:#fff;z-index:3}
+.strip{position:absolute;left:0;top:calc(76*var(--u));display:flex;gap:calc(120*var(--u));align-items:flex-start;will-change:transform;transform:translate3d(100vw,0,0)}
+.lead{display:flex;gap:calc(64*var(--u));align-items:flex-start;flex:none}
+.lead h2{font-family:var(--display);font-weight:400;font-size:calc(64*var(--u));line-height:.98;text-transform:uppercase;white-space:nowrap;letter-spacing:.005em}
+.lead h2 span{display:block}
+.lead h2 .g{color:var(--gold)}
+.lead .cols{width:calc(250*var(--u));display:flex;flex-direction:column;gap:calc(14*var(--u));font-size:calc(12*var(--u));line-height:1.5;color:rgba(255,255,255,.62);padding-top:calc(6*var(--u))}
+.cards{display:flex;flex:none}
+.card{width:calc(270*var(--u));padding:0 calc(30*var(--u));border-left:1px solid rgba(255,255,255,.12);flex:none;--s:-40%}
+.card:first-child{border-left:0}
+.card svg{width:calc(38*var(--u));height:calc(38*var(--u));stroke:#fff;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;margin-bottom:calc(22*var(--u));opacity:clamp(0, calc((var(--sn) + .2) * 2), 1)}
+.card h3,.card p{background:linear-gradient(90deg,#fff calc(var(--s) - 34%),var(--gold) calc(var(--s) - 6%),transparent calc(var(--s) + 26%));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.card h3{font-family:var(--display);font-weight:400;font-size:calc(26*var(--u));line-height:1.02;text-transform:uppercase;margin-bottom:calc(14*var(--u))}
+.card p{font-size:calc(12.4*var(--u));line-height:1.5}
+:lang(ru) .card h3{font-size:calc(22*var(--u))}
+.pill{position:absolute;left:50%;bottom:calc(36*var(--u));transform:translate(-50%,calc((1 - var(--ph,0)) * 24px));opacity:var(--ph,0);transition:opacity .6s ease,transform .6s ease;border:1px solid rgba(255,255,255,.7);border-radius:999px;padding:calc(10*var(--u)) calc(22*var(--u));font-size:max(calc(10*var(--u)),11px);font-weight:500;text-transform:uppercase;letter-spacing:.1em;color:#fff;white-space:nowrap;min-height:36px;display:inline-flex;align-items:center}
+.pill:hover{background:#fff;color:#111}
+
+@media (max-width:767px), (orientation:portrait){
+  .nav{padding:16px 20px 0}
+  .nav .logo img{height:52px}
+  .nav .right{gap:10px}
+  .nav .hide-phone{display:none}
+  .nav .outline-pill{display:none}
+  .readout{font-size:11px;left:20px;top:auto;bottom:auto;top:22px;z-index:30}
+  .strip{top:calc(44*var(--u));gap:calc(56*var(--u));padding-left:22px}
+  .lead{flex-direction:column;gap:calc(22*var(--u))}
+  .lead h2{font-size:calc(46*var(--u))}
+  .lead .cols{width:calc(300*var(--u));font-size:calc(13*var(--u))}
+  .card{width:calc(250*var(--u))}
+  .card h3{font-size:calc(26*var(--u))}
+  .card p{font-size:calc(13*var(--u))}
+  .giant{font-size:calc(180*var(--u))}
+}
+/* readout sits under the nav on phones, so hide while nav is on screen */
+.readout.under-nav{visibility:hidden}
+
+/* ---------- Menu overlay ---------- */
+.menu{position:fixed;inset:0;z-index:100;background:#111;color:#fff;display:flex;flex-direction:column;padding:28px clamp(20px,4vw,56px);transform:translateY(-100%);transition:transform .55s cubic-bezier(.7,0,.2,1);visibility:hidden}
+.menu.open{transform:none;visibility:visible}
+.menu .top{display:flex;justify-content:space-between;align-items:center}
+.menu .top img{height:64px;width:auto}
+.menu .close{background:none;border:1px solid rgba(255,255,255,.5);border-radius:999px;color:#fff;padding:10px 18px;text-transform:uppercase;letter-spacing:.1em;font-size:12px;cursor:pointer}
+.menu nav{margin-top:auto;margin-bottom:auto;display:flex;flex-direction:column;gap:4px}
+.menu nav a{font-family:var(--display);font-size:clamp(44px,8vw,112px);line-height:1;text-transform:uppercase;transition:color .2s}
+.menu nav a:hover{color:var(--gold)}
+.menu nav a small{font-family:var(--mono);font-size:12px;vertical-align:top;margin-right:12px;color:rgba(255,255,255,.4)}
+.menu .meta{display:flex;flex-wrap:wrap;gap:12px 32px;font-size:14px;color:rgba(255,255,255,.62)}
+.menu .meta a:hover{color:#fff}
+
+/* ---------- Page sections ---------- */
+.wrap{max-width:1360px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
+section.sec{padding:clamp(72px,10vw,150px) 0;border-top:1px solid var(--line)}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.14em;font-weight:600;color:var(--accent);display:flex;align-items:center;gap:10px;margin-bottom:22px}
+.eyebrow::before{content:"";width:22px;height:1px;background:currentColor}
+.h-big{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(40px,6.2vw,96px);line-height:.96;letter-spacing:.005em;max-width:16ch}
+.h-big em{font-style:normal;color:var(--accent)}
+.lede{font-size:clamp(16px,1.35vw,19px);color:var(--muted);max-width:56ch}
+
+.about-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,6vw,96px);align-items:end}
+.about-grid .lede + .lede{margin-top:16px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(56px,7vw,100px);border-top:1px solid var(--line)}
+.stat{padding:28px 24px 0 0;border-right:1px solid var(--line)}
+.stat + .stat{padding-left:24px}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(48px,6vw,88px);line-height:1}
+.stat span{display:block;margin-top:10px;color:var(--muted);font-size:14px}
+
+.routes-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,64px)}
+.route{display:grid;grid-template-columns:72px 1fr auto;align-items:center;gap:20px;padding:22px 0;border-top:1px solid var(--line);transition:padding .3s ease}
+.route:last-child{border-bottom:1px solid var(--line)}
+.route .n{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.route .c{font-family:var(--display);font-size:clamp(34px,5vw,72px);line-height:1;text-transform:uppercase;transition:color .25s}
+.route .p{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+.route .p svg{width:36px;height:10px;vertical-align:middle;margin:0 8px;stroke:currentColor;fill:none}
+.route:hover{padding-left:14px}
+.route:hover .c{color:var(--accent)}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:clamp(40px,5vw,72px);counter-reset:s}
+.step{padding:28px 28px 8px 0;border-top:2px solid var(--fg);margin-right:20px}
+.step .k{font-family:var(--mono);font-size:12px;color:var(--accent)}
+.step h3{font-family:var(--display);font-weight:400;font-size:clamp(24px,2.2vw,32px);line-height:1.05;text-transform:uppercase;margin:16px 0 12px}
+.step p{color:var(--muted);font-size:15px}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,100px)}
+.c-list{margin-top:40px;display:flex;flex-direction:column}
+.c-row{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:18px 0;border-top:1px solid var(--line);align-items:baseline}
+.c-row:last-child{border-bottom:1px solid var(--line)}
+.c-row dt{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.c-row dd{font-size:clamp(17px,1.5vw,21px);font-weight:500}
+.c-row dd a:hover{color:var(--accent)}
+.socials{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap}
+.socials a{border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-size:13px;font-weight:500;display:inline-flex;gap:8px;align-items:center}
+.socials a:hover{border-color:var(--fg)}
+.socials svg{width:16px;height:16px}
+form.cf{background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;gap:16px;align-self:start}
+.cf label{display:flex;flex-direction:column;gap:8px;font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:600}
+.cf input,.cf select,.cf textarea{background:var(--field);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:16px;text-transform:none;letter-spacing:0;font-weight:400;color:var(--fg);width:100%}
+.cf textarea{min-height:120px;resize:vertical}
+.cf input:focus,.cf select:focus,.cf textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.cf .row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cf button{margin-top:6px;background:var(--fg);color:var(--bg);border:0;border-radius:999px;padding:16px 26px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:13px;cursor:pointer;display:inline-flex;justify-content:space-between;align-items:center}
+.cf button:hover{background:var(--accent);color:#111}
+.cf .note{font-size:12px;color:var(--muted)}
+.cf .status{font-size:14px;font-weight:500;min-height:1.5em}
+
+footer.ft{background:#111;color:#fff;padding:clamp(56px,7vw,96px) 0 32px}
+.ft-top{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px}
+.ft-logo{width:min(240px,70%);height:auto}
+.ft p.tag{color:rgba(255,255,255,.6);font-size:14px;margin-top:14px;max-width:32ch}
+.ft h4{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,.45);font-weight:600;margin-bottom:16px}
+.ft ul{list-style:none;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.ft ul a:hover{color:var(--gold)}
+.ft-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;border-top:1px solid rgba(255,255,255,.12);margin-top:56px;padding-top:24px;font-size:13px;color:rgba(255,255,255,.5)}
+.ft-bottom .ctrl{display:flex;gap:16px;align-items:center}
+.ft-bottom button{background:none;border:0;color:inherit;cursor:pointer;text-transform:uppercase;letter-spacing:.1em;font-size:12px}
+.ft-bottom button[aria-pressed="true"]{color:#fff}
+
+@media (max-width:900px){
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr;row-gap:28px}
+  .ft-top{grid-template-columns:1fr 1fr}
+  .ft-top > div:first-child{grid-column:1 / -1}
+}
+@media (max-width:560px){
+  .stats{grid-template-columns:1fr}
+  .stat,.stat + .stat{padding:22px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .steps{grid-template-columns:1fr}
+  .route{grid-template-columns:40px 1fr}
+  .route .p{grid-column:2}
+  .cf .row2{grid-template-columns:1fr}
+  .c-row{grid-template-columns:1fr;gap:4px}
+}
+@media (prefers-reduced-motion:reduce){
+  .hint i{animation:none}
+  .menu{transition:none}
+}
+</style>
+</head>
+<body>
+
+<div class="track" id="track">
+  <header class="nav">
+    <a class="logo" href="#" aria-label="UZ LEGAL LOGISTIC"><img src="img/logo-day.webp" alt="UZ LEGAL LOGISTIC" width="900" height="788"></a>
+    <div class="right">
+      <div class="langs" role="group" aria-label="Til / Язык / Language">
+        <button type="button" data-lang="uz">UZ</button><button type="button" data-lang="ru">RU</button><button type="button" data-lang="en">EN</button>
+      </div>
+      <button type="button" data-open-menu><span aria-hidden="true">→ </span><span data-i18n="nav.menu">Menyu</span></button>
+      <a class="hide-phone" href="https://t.me/Uzlegallogistics" target="_blank" rel="noopener">Telegram</a>
+      <button type="button" class="icon-btn" data-theme-toggle aria-label="Theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg></button>
+      <a class="outline-pill" href="#contact" data-i18n="nav.cta">Ariza qoldirish</a>
+    </div>
+  </header>
+
+  <div class="scene" id="scene">
+    <video id="clip" muted playsinline preload="auto" disablepictureinpicture disableremoteplayback tabindex="-1" aria-hidden="true"
+      poster="media/poster.jpg"></video>
+    <div class="giant" id="giant" aria-hidden="true"><span data-i18n="giant">Xizmatlarimiz</span></div>
+    <div class="readout" id="readout" aria-hidden="true"><span id="kmh">00</span> <span data-i18n="kmh">KM/SOAT</span></div>
+    <div class="hint" id="hint" aria-hidden="true"><span data-i18n="hint">Pastga aylantiring</span><i></i></div>
+    <div class="band" id="band">
+      <div class="strip" id="strip">
+        <div class="lead">
+          <h2><span data-i18n="s.h1">Yukingizning</span><span data-i18n="s.h2">ishonchli logistikasi</span><span class="g" data-i18n="s.h3">va huquqiy xavfsizligi.</span></h2>
+          <div class="cols">
+            <p data-i18n="s.p1"></p>
+            <p data-i18n="s.p2"></p>
+          </div>
+        </div>
+        <div class="cards" id="cards">
+          <article class="card">
+            <svg viewBox="0 0 38 38"><path d="M3 24V11h19v13M22 15h7l5 6v3h-12"/><circle cx="10" cy="27" r="3"/><circle cx="28" cy="27" r="3"/><path d="M3 24h4M13 24h12M31 24h3"/></svg>
+            <h3 data-i18n="c1t"></h3><p data-i18n="c1b"></p>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 38 38"><rect x="9" y="4" width="20" height="23" rx="4"/><path d="M9 16h20M14 9h10"/><circle cx="14" cy="21.5" r="1.5"/><circle cx="24" cy="21.5" r="1.5"/><path d="M13 27l-5 7M25 27l5 7M10.5 31h17"/></svg>
+            <h3 data-i18n="c2t"></h3><p data-i18n="c2b"></p>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 38 38"><path d="M35 9c1-2-1-4-3-3l-8 6-14-5-3 3 11 7-6 6-5-1-2 2 6 3 3 6 2-2-1-5 6-6 7 11 3-3-5-14z"/></svg>
+            <h3 data-i18n="c3t"></h3><p data-i18n="c3b"></p>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 38 38"><path d="M23 4H9a2 2 0 0 0-2 2v26a2 2 0 0 0 2 2h20a2 2 0 0 0 2-2V12z"/><path d="M23 4v8h8M12 18h12M12 23h7"/><path d="M19 29l3 3 6-6"/></svg>
+            <h3 data-i18n="c4t"></h3><p data-i18n="c4b"></p>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 38 38"><path d="M19 5v27M11 34h16M7 10h24M19 7.5V10"/><path d="M7 10l-5 11a5 5 0 0 0 10 0zM31 10l-5 11a5 5 0 0 0 10 0z"/></svg>
+            <h3 data-i18n="c5t"></h3><p data-i18n="c5b"></p>
+          </article>
+        </div>
+      </div>
+      <a class="pill" href="#services" id="pill" data-i18n="pill">Xizmatlarimiz</a>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="sec" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <p class="eyebrow" data-i18n="about.label"></p>
+          <h2 class="h-big" data-i18n="about.title"></h2>
+        </div>
+        <div>
+          <p class="lede" data-i18n="about.p1"></p>
+          <p class="lede" data-i18n="about.p2"></p>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b data-stat="years">—</b><span data-i18n="stat1"></span></div>
+        <div class="stat"><b data-stat="cargo">—</b><span data-i18n="stat2"></span></div>
+        <div class="stat"><b data-stat="partners">—</b><span data-i18n="stat3"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="routes">
+    <div class="wrap">
+      <div class="routes-head">
+        <div>
+          <p class="eyebrow" data-i18n="routes.label"></p>
+          <h2 class="h-big" data-i18n="routes.title"></h2>
+        </div>
+        <p class="lede" data-i18n="routes.p"></p>
+      </div>
+      <div id="routeList"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="process">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="process.label"></p>
+      <h2 class="h-big" data-i18n="process.title"></h2>
+      <div class="steps">
+        <div class="step"><span class="k">01</span><h3 data-i18n="p1t"></h3><p data-i18n="p1b"></p></div>
+        <div class="step"><span class="k">02</span><h3 data-i18n="p2t"></h3><p data-i18n="p2b"></p></div>
+        <div class="step"><span class="k">03</span><h3 data-i18n="p3t"></h3><p data-i18n="p3b"></p></div>
+        <div class="step"><span class="k">04</span><h3 data-i18n="p4t"></h3><p data-i18n="p4b"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow" data-i18n="contact.label"></p>
+        <h2 class="h-big" data-i18n="contact.title"></h2>
+        <dl class="c-list">
+          <div class="c-row"><dt data-i18n="contact.phone"></dt><dd><a href="tel:+998998433668">+998 99 843 36 68</a></dd></div>
+          <div class="c-row"><dt data-i18n="contact.email"></dt><dd><a href="mailto:info@uzll.uz">info@uzll.uz</a></dd></div>
+          <div class="c-row"><dt data-i18n="contact.addr"></dt><dd><a id="mapLink" target="_blank" rel="noopener" data-i18n="contact.addrv"></a></dd></div>
+        </dl>
+        <div class="socials">
+          <a href="https://t.me/Uzlegallogistics" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.6 13.3 1.9 11.8c-1-.3-1-1 .2-1.5l18.4-7.1c.9-.3 1.6.2 1.4 1.1z"/></svg>Telegram</a>
+          <a href="https://www.instagram.com/uzlegallogistics/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</a>
+        </div>
+      </div>
+      <form class="cf" id="cf" novalidate>
+        <div class="row2">
+          <label><span data-i18n="f.name"></span><input name="name" autocomplete="name" required></label>
+          <label><span data-i18n="f.phone"></span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+998" required></label>
+        </div>
+        <label><span data-i18n="f.service"></span>
+          <select name="service" id="svcSelect"></select>
+        </label>
+        <label><span data-i18n="f.msg"></span><textarea name="message" data-i18n-ph="f.msgph"></textarea></label>
+        <button type="submit"><span data-i18n="f.send"></span><span aria-hidden="true">→</span></button>
+        <p class="status" id="cfStatus" role="status" aria-live="polite"></p>
+        <p class="note" data-i18n="f.note"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-top">
+      <div>
+        <img class="ft-logo" src="img/logo-night.webp" alt="UZ LEGAL LOGISTIC" width="900" height="776" loading="lazy">
+        <p class="tag" data-i18n="ft.tag"></p>
+      </div>
+      <div><h4 data-i18n="ft.menu"></h4><ul id="ftMenu"></ul></div>
+      <div><h4 data-i18n="ft.services"></h4><ul id="ftServices"></ul></div>
+      <div><h4 data-i18n="ft.contacts"></h4>
+        <ul>
+          <li><a href="tel:+998998433668">+998 99 843 36 68</a></li>
+          <li><a href="mailto:info@uzll.uz">info@uzll.uz</a></li>
+          <li><a href="https://t.me/Uzlegallogistics" target="_blank" rel="noopener">Telegram</a></li>
+          <li><a href="https://www.instagram.com/uzlegallogistics/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>© <span id="yr">2026</span> UZ LEGAL LOGISTIC. <span data-i18n="ft.rights"></span></span>
+      <div class="ctrl">
+        <div class="langs ft-langs" role="group" aria-label="Language"><button type="button" data-lang="uz">UZ</button><button type="button" data-lang="ru">RU</button><button type="button" data-lang="en">EN</button></div>
+        <button type="button" data-theme-toggle data-i18n="ft.theme"></button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="top">
+    <img src="img/logo-night.webp" alt="UZ LEGAL LOGISTIC" width="900" height="776">
+    <button class="close" type="button" data-close-menu data-i18n="m.close"></button>
+  </div>
+  <nav id="menuNav"></nav>
+  <div class="meta">
+    <a href="tel:+998998433668">+998 99 843 36 68</a>
+    <a href="mailto:info@uzll.uz">info@uzll.uz</a>
+    <a href="https://t.me/Uzlegallogistics" target="_blank" rel="noopener">Telegram</a>
+    <a href="https://www.instagram.com/uzlegallogistics/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</div>
+
+<script>
+/* =========================================================
+   CONFIG: edit company facts here
+   ========================================================= */
+const CONFIG = {
+  video1080: "media/hero-1080.mp4",
+  video720:  "media/hero-720.mp4",
+  // Real figures go here (null shows "—"). Example: years: "8+"
+  stats: { years: null, cargo: null, partners: "34+" },
+  // Where the contact form posts JSON. Empty = opens the visitor's e-mail app addressed to info@uzll.uz
+  formEndpoint: "",
+  email: "info@uzll.uz",
+  routes: ["china","turkey","azerbaijan","saudi","uae","malaysia"]
+};
+
+/* =========================================================
+   TRANSLATIONS
+   ========================================================= */
+const I18N = {
+uz:{
+  "meta.title":"UZ LEGAL LOGISTIC: yukingizning ishonchli logistikasi",
+  "meta.desc":"Xalqaro avtomobil, temir yoʻl va avia yuk tashuvlari, bojxona rasmiylashtiruvi va huquqiy maslahat. Toshkent.",
+  "nav.menu":"Menyu","nav.cta":"Ariza qoldirish","pill":"Xizmatlarimiz","giant":"Xizmatlarimiz","kmh":"KM/SOAT","hint":"Pastga aylantiring",
+  "s.h1":"Yukingizning","s.h2":"ishonchli logistikasi","s.h3":"va huquqiy xavfsizligi.",
+  "s.p1":"Avtomobil, temir yoʻl va havo yoʻli orqali tashishdan tortib bojxona rasmiylashtiruvigacha, yukingizning butun yoʻlini oʻz zimmamizga olamiz.",
+  "s.p2":"Bitta hamkor, bitta masʼul menejer va yuk joʻnatilgan joydan manzilgacha toʻliq nazorat.",
+  "c1t":"Avtomobil<br>tashuvlari","c1b":"Yevropa, MDH davlatlari va Osiyo boʻylab xalqaro avtomobil yoʻnalishlari.",
+  "c2t":"Temir yoʻl<br>tashuvlari","c2b":"Ogʻir va katta hajmli yuklarni uzoq masofalarga temir yoʻl orqali tashish.",
+  "c3t":"Avia<br>tashuvlar","c3b":"Shoshilinch yuklarni dunyoning istalgan hududiga havo yoʻli orqali tez yetkazish.",
+  "c4t":"Bojxona<br>rasmiylashtiruvi","c4b":"Hujjatlarni tayyorlash, deklaratsiyalash va bojxona tartib-taomillarini toʻliq olib borish.",
+  "c5t":"Huquqiy<br>maslahat","c5b":"Tashqi savdo shartnomalari, bojxona va logistika masalalari boʻyicha yuridik maslahat.",
+  "about.label":"Biz haqimizda","about.title":"Biznesingiz <em>barqarorligi</em> va oʻsishi uchun ishonchli hamkor",
+  "about.p1":"UZ LEGAL LOGISTIC har qanday murakkablikdagi logistika zanjirlarini loyihalaydi va amalga oshiradi.",
+  "about.p2":"Yuk tashish, bojxona rasmiylashtiruvi va huquqiy maslahatni bitta kompaniyada birlashtiramiz. Siz bir nechta pudratchi bilan emas, bitta jamoa bilan ishlaysiz.",
+  "stat1":"Yil bozorda","stat2":"Yetkazilgan yuklar","stat3":"Ishonchli hamkorlar",
+  "routes.label":"Global yoʻnalishlar","routes.title":"Toshkentdan <em>dunyoga</em>","routes.p":"Asosiy yoʻnalishlarimiz. Boshqa davlatlar uchun ham marshrut tuzib beramiz.",
+  "r.china":"Xitoy","r.turkey":"Turkiya","r.azerbaijan":"Ozarbayjon","r.saudi":"Saudiya Arabistoni","r.uae":"Dubay (BAA)","r.malaysia":"Malayziya","r.from":"Toshkent",
+  "process.label":"Qanday ishlaymiz","process.title":"Arizadan <em>yetkazib berishgacha</em>",
+  "p1t":"Ariza","p1b":"Yuk, yoʻnalish va muddat haqida maʼlumot qoldirasiz.",
+  "p2t":"Hisob-kitob","p2b":"Eng mos transport turi, marshrut va narxni taklif qilamiz.",
+  "p3t":"Hujjatlar","p3b":"Shartnoma, deklaratsiya va bojxona rasmiylashtiruvini oʻzimiz olib boramiz.",
+  "p4t":"Yetkazish","p4b":"Yukni manzilgacha kuzatib boramiz va har bosqichda xabar beramiz.",
+  "contact.label":"Aloqa","contact.title":"Yukingizni <em>biz bilan</em> joʻnating",
+  "contact.phone":"Telefon","contact.email":"E-pochta","contact.addr":"Manzil","contact.addrv":"Toshkent sh., Olmazor tumani, Sebzor koʻchasi, 18-uy",
+  "f.name":"Ismingiz","f.phone":"Telefon raqamingiz","f.service":"Xizmat turi","f.msg":"Xabar","f.msgph":"Yuk turi, ogʻirligi, qayerdan va qayerga…",
+  "f.send":"Yuborish","f.note":"Maʼlumotlaringiz faqat siz bilan bogʻlanish uchun ishlatiladi.","f.ok":"Rahmat! Tez orada siz bilan bogʻlanamiz.","f.err":"Ism va telefon raqamini kiriting.","f.fail":"Yuborib boʻlmadi. Iltimos, qoʻngʻiroq qiling: +998 99 843 36 68","f.mail":"E-pochta ilovasi ochildi. Xatni yuborishni unutmang.","f.other":"Boshqa",
+  "ft.tag":"Yukingizning ishonchli logistikasi va huquqiy xavfsizligi.","ft.menu":"Menyu","ft.services":"Xizmatlar","ft.contacts":"Aloqa","ft.rights":"Barcha huquqlar himoyalangan.","ft.theme":"Kun / Tun",
+  "m.services":"Xizmatlar","m.about":"Biz haqimizda","m.routes":"Yoʻnalishlar","m.process":"Qanday ishlaymiz","m.contact":"Aloqa","m.close":"Yopish"
+},
+ru:{
+  "meta.title":"UZ LEGAL LOGISTIC: надёжная логистика вашего груза",
+  "meta.desc":"Международные автомобильные, железнодорожные и авиаперевозки, таможенное оформление и юридические консультации. Ташкент.",
+  "nav.menu":"Меню","nav.cta":"Оставить заявку","pill":"Наши услуги","giant":"Наши услуги","kmh":"КМ/Ч","hint":"Прокрутите вниз",
+  "s.h1":"Надёжная логистика","s.h2":"и юридическая защита","s.h3":"вашего груза.",
+  "s.p1":"От автомобильных, железнодорожных и авиаперевозок до таможенного оформления: мы берём на себя весь путь вашего груза.",
+  "s.p2":"Один партнёр, один ответственный менеджер и полный контроль от отправки до места назначения.",
+  "c1t":"Автомобильные<br>перевозки","c1b":"Международные автомобильные маршруты по Европе, странам СНГ и Азии.",
+  "c2t":"Железнодорожные<br>перевозки","c2b":"Перевозка тяжёлых и крупногабаритных грузов на дальние расстояния.",
+  "c3t":"Авиа-<br>перевозки","c3b":"Быстрая доставка срочных грузов по воздуху в любой регион мира.",
+  "c4t":"Таможенное<br>оформление","c4b":"Подготовка документов, декларирование и полное сопровождение таможенных процедур.",
+  "c5t":"Юридические<br>консультации","c5b":"Консультации по внешнеторговым контрактам, таможенным и логистическим вопросам.",
+  "about.label":"О компании","about.title":"Надёжный партнёр для <em>стабильности</em> и роста вашего бизнеса",
+  "about.p1":"UZ LEGAL LOGISTIC проектирует и реализует логистические цепочки любой сложности.",
+  "about.p2":"Мы объединяем перевозку, таможенное оформление и юридическое сопровождение в одной компании. Вы работаете не с несколькими подрядчиками, а с одной командой.",
+  "stat1":"Лет на рынке","stat2":"Доставленных грузов","stat3":"Надёжных партнёров",
+  "routes.label":"Международные направления","routes.title":"Из Ташкента <em>в мир</em>","routes.p":"Наши основные направления. Маршрут в другие страны тоже построим.",
+  "r.china":"Китай","r.turkey":"Турция","r.azerbaijan":"Азербайджан","r.saudi":"Саудовская Аравия","r.uae":"Дубай (ОАЭ)","r.malaysia":"Малайзия","r.from":"Ташкент",
+  "process.label":"Как мы работаем","process.title":"От заявки <em>до доставки</em>",
+  "p1t":"Заявка","p1b":"Вы оставляете данные о грузе, направлении и сроках.",
+  "p2t":"Расчёт","p2b":"Предлагаем оптимальный вид транспорта, маршрут и стоимость.",
+  "p3t":"Документы","p3b":"Берём на себя договор, декларацию и таможенное оформление.",
+  "p4t":"Доставка","p4b":"Сопровождаем груз до места назначения и сообщаем о каждом этапе.",
+  "contact.label":"Контакты","contact.title":"Отправьте груз <em>вместе с нами</em>",
+  "contact.phone":"Телефон","contact.email":"E-mail","contact.addr":"Адрес","contact.addrv":"г. Ташкент, Алмазарский район, ул. Себзор, 18",
+  "f.name":"Ваше имя","f.phone":"Номер телефона","f.service":"Услуга","f.msg":"Сообщение","f.msgph":"Тип груза, вес, откуда и куда…",
+  "f.send":"Отправить","f.note":"Ваши данные используются только для связи с вами.","f.ok":"Спасибо! Мы скоро свяжемся с вами.","f.err":"Укажите имя и номер телефона.","f.fail":"Не удалось отправить. Позвоните нам: +998 99 843 36 68","f.mail":"Открылось почтовое приложение. Не забудьте отправить письмо.","f.other":"Другое",
+  "ft.tag":"Надёжная логистика и юридическая защита вашего груза.","ft.menu":"Меню","ft.services":"Услуги","ft.contacts":"Контакты","ft.rights":"Все права защищены.","ft.theme":"День / Ночь",
+  "m.services":"Услуги","m.about":"О компании","m.routes":"Направления","m.process":"Как мы работаем","m.contact":"Контакты","m.close":"Закрыть"
+},
+en:{
+  "meta.title":"UZ LEGAL LOGISTIC: reliable logistics for your cargo",
+  "meta.desc":"International road, rail and air freight, customs clearance and legal advice. Tashkent, Uzbekistan.",
+  "nav.menu":"Menu","nav.cta":"Get a quote","pill":"Our services","giant":"Our services","kmh":"KM/H","hint":"Scroll down",
+  "s.h1":"Reliable logistics","s.h2":"and legal security","s.h3":"for your cargo.",
+  "s.p1":"From road, rail and air freight to customs clearance, we take care of your cargo's entire journey.",
+  "s.p2":"One partner, one dedicated manager and full visibility from origin to destination.",
+  "c1t":"Road<br>freight","c1b":"International road routes across Europe, the CIS and Asia.",
+  "c2t":"Rail<br>freight","c2b":"Heavy and bulky cargo moved by rail over long distances.",
+  "c3t":"Air<br>freight","c3b":"Fast delivery of urgent cargo by air to any region of the world.",
+  "c4t":"Customs<br>clearance","c4b":"Document preparation, declarations and full handling of customs procedures.",
+  "c5t":"Legal<br>advice","c5b":"Legal advice on foreign trade contracts, customs and logistics matters.",
+  "about.label":"About us","about.title":"A reliable partner for your business's <em>stability</em> and growth",
+  "about.p1":"UZ LEGAL LOGISTIC designs and runs logistics chains of any complexity.",
+  "about.p2":"We bring freight, customs clearance and legal support together in one company, so you work with one team instead of several contractors.",
+  "stat1":"Years in the market","stat2":"Shipments delivered","stat3":"Trusted partners",
+  "routes.label":"Global routes","routes.title":"From Tashkent <em>to the world</em>","routes.p":"Our main lanes. We build routes to other countries on request.",
+  "r.china":"China","r.turkey":"Turkey","r.azerbaijan":"Azerbaijan","r.saudi":"Saudi Arabia","r.uae":"Dubai (UAE)","r.malaysia":"Malaysia","r.from":"Tashkent",
+  "process.label":"How we work","process.title":"From request <em>to delivery</em>",
+  "p1t":"Request","p1b":"Tell us about the cargo, the route and the deadline.",
+  "p2t":"Quote","p2b":"We propose the best mode of transport, route and price.",
+  "p3t":"Paperwork","p3b":"We handle the contract, declaration and customs clearance.",
+  "p4t":"Delivery","p4b":"We track the cargo to its destination and update you at every stage.",
+  "contact.label":"Contact","contact.title":"Ship your cargo <em>with us</em>",
+  "contact.phone":"Phone","contact.email":"Email","contact.addr":"Address","contact.addrv":"18 Sebzor St, Olmazor district, Tashkent, Uzbekistan",
+  "f.name":"Your name","f.phone":"Phone number","f.service":"Service","f.msg":"Message","f.msgph":"Cargo type, weight, from where to where…",
+  "f.send":"Send","f.note":"Your details are used only to contact you.","f.ok":"Thank you! We'll get back to you shortly.","f.err":"Please enter your name and phone number.","f.fail":"Couldn't send. Please call us: +998 99 843 36 68","f.mail":"Your email app has opened. Don't forget to send the message.","f.other":"Other",
+  "ft.tag":"Reliable logistics and legal security for your cargo.","ft.menu":"Menu","ft.services":"Services","ft.contacts":"Contact","ft.rights":"All rights reserved.","ft.theme":"Day / Night",
+  "m.services":"Services","m.about":"About us","m.routes":"Routes","m.process":"How we work","m.contact":"Contact","m.close":"Close"
+}};
+
+/* =========================================================
+   Helpers
+   ========================================================= */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const store = {
+  get(k){ try { return localStorage.getItem(k); } catch(e){ return null; } },
+  set(k, v){ try { localStorage.setItem(k, v); } catch(e){} }
+};
+const params = new URLSearchParams(location.search);
+const REC = params.get("rec") === "1";
+
+/* =========================================================
+   Theme (sections below the hero; the hero is the film itself)
+   ========================================================= */
+const root = document.documentElement;
+function applyTheme(t){ root.setAttribute("data-theme", t); }
+applyTheme(store.get("uzll-theme") || "auto");
+$$("[data-theme-toggle]").forEach(b => b.addEventListener("click", () => {
+  const cur = root.getAttribute("data-theme");
+  const isDark = cur === "dark" || (cur === "auto" && matchMedia("(prefers-color-scheme: dark)").matches);
+  const next = isDark ? "light" : "dark";
+  applyTheme(next); store.set("uzll-theme", next);
+}));
+
+/* =========================================================
+   Language
+   ========================================================= */
+let LANG = "uz";
+function pickLang(){
+  const q = params.get("lang"); if (q && I18N[q]) return q;
+  const s = store.get("uzll-lang"); if (s && I18N[s]) return s;
+  const n = (navigator.language || "uz").slice(0,2);
+  return n === "ru" ? "ru" : n === "en" ? "en" : "uz";
+}
+const SERVICE_KEYS = ["c1t","c2t","c3t","c4t","c5t"];
+const MENU = [["m.services","#services"],["m.about","#about"],["m.routes","#routes"],["m.process","#process"],["m.contact","#contact"]];
+function setLang(l){
+  LANG = l; const d = I18N[l];
+  root.lang = l;
+  document.title = d["meta.title"];
+  $('meta[name="description"]').setAttribute("content", d["meta.desc"]);
+  $$("[data-i18n]").forEach(el => { const v = d[el.dataset.i18n]; if (v != null) el.innerHTML = v; });
+  $$("[data-i18n-ph]").forEach(el => el.placeholder = d[el.dataset.i18nPh]);
+  $$("[data-lang]").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === l));
+  // routes
+  $("#routeList").innerHTML = CONFIG.routes.map((k, i) =>
+    `<div class="route"><span class="n">${String(i+1).padStart(2,"0")}</span><span class="c">${d["r."+k]}</span><span class="p">${d["r.from"]}<svg viewBox="0 0 36 10"><path d="M0 5h33M29 1l4 4-4 4"/></svg>${d["r."+k]}</span></div>`).join("");
+  // service names in form + footer
+  const names = SERVICE_KEYS.map(k => d[k].replace("<br>", " ").replace("- ", "").replace(/-\s/, ""));
+  $("#svcSelect").innerHTML = names.map(n => `<option>${n}</option>`).join("") + `<option>${d["f.other"]}</option>`;
+  $("#ftServices").innerHTML = names.map(n => `<li><a href="#services">${n}</a></li>`).join("");
+  $("#ftMenu").innerHTML = MENU.map(([k,h]) => `<li><a href="${h}">${d[k]}</a></li>`).join("");
+  $("#menuNav").innerHTML = MENU.map(([k,h],i) => `<a href="${h}"><small>0${i+1}</small>${d[k]}</a>`).join("");
+  $("#mapLink").href = "https://yandex.uz/maps/?text=" + encodeURIComponent("Toshkent, Olmazor tumani, Sebzor ko'chasi 18");
+  store.set("uzll-lang", l);
+  requestAnimationFrame(layout);
+}
+$$("[data-lang]").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
+
+// stats
+$$("[data-stat]").forEach(el => { const v = CONFIG.stats[el.dataset.stat]; el.textContent = v == null ? "—" : v; });
+$("#yr").textContent = new Date().getFullYear();
+
+/* =========================================================
+   Menu
+   ========================================================= */
+const menu = $("#menu");
+function openMenu(o){ menu.classList.toggle("open", o); menu.setAttribute("aria-hidden", !o); document.body.style.overflow = o ? "hidden" : ""; }
+$$("[data-open-menu]").forEach(b => b.addEventListener("click", () => openMenu(true)));
+$$("[data-close-menu]").forEach(b => b.addEventListener("click", () => openMenu(false)));
+addEventListener("keydown", e => { if (e.key === "Escape") openMenu(false); });
+
+/* =========================================================
+   Scroll-driven hero
+   ========================================================= */
+const A = 2.4;                 // viewports for the clip
+const track = $("#track"), scene = $("#scene"), video = $("#clip");
+const giant = $("#giant"), strip = $("#strip"), readout = $("#readout"), kmhEl = $("#kmh"), hint = $("#hint");
+const cards = $$(".card");
+const PHONE_MQ = matchMedia("(max-width:767px), (orientation:portrait)");
+let vw = 0, vh = 0, B = 1, stripW = 0, giantW = 0, cardLefts = [];
+let duration = 4.04, cur = 0, target = 0;
+let phone = false;
+
+video.src = innerWidth <= 900 ? CONFIG.video720 : CONFIG.video1080;
+video.addEventListener("loadedmetadata", () => { if (isFinite(video.duration) && video.duration > 0) duration = video.duration; });
+
+function layout(){
+  vw = document.documentElement.clientWidth;
+  vh = scene.clientHeight || innerHeight;
+  phone = PHONE_MQ.matches || vw <= vh;
+  let w, h, left, top;
+  if (!phone){
+    const s = Math.max(vw / 1920, vh / 1080);
+    w = 1920 * s; h = 1080 * s; left = (vw - w) / 2; top = (vh - h) / 2;
+  } else {
+    w = 1.55 * vw; h = w * 9 / 16;
+    left = vw / 2 - 0.40 * w;
+    top = 0.36 * vh - 0.448 * h;
+  }
+  video.style.width = w + "px"; video.style.height = h + "px";
+  video.style.transform = `translate3d(${left}px,${top}px,0)`;
+  const edge = top + 0.448 * h;
+  scene.style.setProperty("--edge-px", edge + "px");
+  scene.style.setProperty("--line-px", (top + 0.9 * h) + "px");
+  stripW = strip.scrollWidth + (phone ? 22 : 0);
+  giantW = giant.scrollWidth;
+  cardLefts = cards.map(c => c.offsetLeft);
+  B = (stripW + 0.45 * vw) / vw * 1.1;
+  track.style.height = ((1 + A + B) * vh) + "px";
+}
+
+let lastY = scrollY, lastT = performance.now(), speed = 0, recSpeed = null;
+function seek(){
+  if (video.readyState >= 1 && !video.seeking && Math.abs(video.currentTime - cur) > 1/60){
+    try { video.currentTime = cur; } catch(e){}
+  }
+}
+video.addEventListener("seeked", seek);
+
+function update(y, now, ease = true){
+  const q = clamp(y / (A * vh));
+  target = q * (duration - 1/48);
+  cur = ease ? cur + (target - cur) * 0.2 : target;
+  seek();
+  scene.style.setProperty("--ph", q >= 0.94 ? 1 : 0);
+  hint.style.opacity = q < 0.02 ? 1 : 0;
+
+  const r = clamp((y - A * vh) / (B * vh));
+  const sx = vw - r * (stripW + 0.45 * vw);
+  strip.style.transform = `translate3d(${sx}px,0,0)`;
+  giant.style.transform = `translate3d(${vw - r * (giantW + vw)}px,0,0)`;
+  for (let i = 0; i < cards.length; i++){
+    const left = sx + cardLefts[i];
+    const sn = clamp((0.98 - left / vw) / 0.3, -0.4, 1.6);
+    cards[i].style.setProperty("--s", (sn * 100) + "%");
+    cards[i].style.setProperty("--sn", sn);
+  }
+
+  // speed readout: smoothed |dy|/dt, px/s / 32
+  if (recSpeed != null) speed = recSpeed;
+  else {
+    const dt = Math.max(1, now - lastT);
+    const inst = Math.abs(y - lastY) / dt * 1000 / 32;
+    speed += (inst - speed) * 0.12;
+  }
+  lastY = y; lastT = now;
+  kmhEl.textContent = String(Math.min(99, Math.round(speed))).padStart(2, "0");
+  readout.classList.toggle("under-nav", phone && y < 90);
+}
+
+function loop(now){
+  if (!REC) update(scrollY, now);
+  requestAnimationFrame(loop);
+}
+
+/* Recorder mode (?rec=1): deterministic progress for frame-by-frame capture */
+if (REC){
+  const dummy = document.createElement("i"); dummy.style.cssText = "position:fixed;opacity:0;pointer-events:none"; document.body.appendChild(dummy);
+  const anim = dummy.animate([
+    { opacity: 0, offset: 0 },
+    { opacity: 0, offset: 0.04, easing: "cubic-bezier(.4,.05,.55,.95)" },
+    { opacity: 1, offset: 0.96 },
+    { opacity: 1, offset: 1 }
+  ], { duration: 11000, fill: "both" });
+  anim.pause();
+  const progAt = t => { anim.currentTime = clamp(t, 0, 11) * 1000; return parseFloat(getComputedStyle(dummy).opacity); };
+  window.__recTime = (v, t) => {
+    const max = track.offsetHeight - vh;
+    const p = progAt(t), p2 = progAt(t + 1/30);
+    const y = p * max;
+    recSpeed = Math.abs(p2 - p) * max * 30 / 32;
+    window.scrollTo(0, y);
+    update(y, t * 1000, false);
+    return cur;
+  };
+}
+
+addEventListener("resize", layout);
+PHONE_MQ.addEventListener?.("change", layout);
+document.fonts?.ready.then(layout);
+setLang(pickLang());
+layout();
+requestAnimationFrame(loop);
+
+/* Services links jump to the point where the strip is on screen */
+function servicesY(){ return (A + B * 0.55) * vh; }
+document.addEventListener("click", e => {
+  const a = e.target.closest('a[href^="#"]'); if (!a) return;
+  const id = a.getAttribute("href");
+  if (menu.classList.contains("open")) openMenu(false);
+  if (id === "#services"){ e.preventDefault(); scrollTo({ top: servicesY(), behavior: "smooth" }); }
+  else if (id === "#"){ e.preventDefault(); scrollTo({ top: 0, behavior: "smooth" }); }
+  else { const t = $(id); if (t){ e.preventDefault(); t.scrollIntoView({ behavior: "smooth" }); } }
+});
+
+/* =========================================================
+   Contact form
+   ========================================================= */
+$("#cf").addEventListener("submit", async e => {
+  e.preventDefault();
+  const f = e.target, d = I18N[LANG], st = $("#cfStatus");
+  const data = Object.fromEntries(new FormData(f));
+  if (!data.name.trim() || data.phone.replace(/\D/g, "").length < 7){ st.textContent = d["f.err"]; return; }
+  data.lang = LANG; data.page = location.href;
+  if (CONFIG.formEndpoint){
+    try {
+      const r = await fetch(CONFIG.formEndpoint, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
+      if (!r.ok) throw 0;
+      st.textContent = d["f.ok"]; f.reset();
+    } catch(err){ st.textContent = d["f.fail"]; }
+  } else {
+    const body = `${data.name}\n${data.phone}\n${data.service}\n\n${data.message}`;
+    location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent("Ariza: " + data.service)}&body=${encodeURIComponent(body)}`;
+    st.textContent = d["f.mail"];
+  }
+});
+</script>
+</body>
+</html>
