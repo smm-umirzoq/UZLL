@@ -73,7 +73,10 @@ img{display:block;max-width:100%}
 
 .scene{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;
   background:linear-gradient(#fff 0, #fff var(--line-px,85%), var(--band) var(--line-px,85%), var(--band) 100%)}
-#clip{position:absolute;left:0;top:0;width:1920px;height:1080px;max-width:none;object-fit:fill;pointer-events:none;background:transparent}
+#clip,#clipc{position:absolute;left:0;top:0;width:1920px;height:1080px;max-width:none;object-fit:fill;pointer-events:none;background:transparent}
+#clipc{opacity:0}
+.cv #clipc{opacity:1}
+.cv #clip{opacity:0}
 .giant{position:absolute;left:0;bottom:calc(100% - var(--edge-px,50%));font-family:var(--display);font-size:calc(330*var(--u));line-height:.8;color:var(--giant);white-space:nowrap;mix-blend-mode:darken;will-change:transform;transform:translate3d(100vw,0,0);pointer-events:none;text-transform:uppercase}
 .readout{position:absolute;left:calc(26*var(--u));top:calc(52*var(--u));font-family:var(--mono);font-size:calc(10.5*var(--u));letter-spacing:.04em;color:var(--ink);opacity:var(--ph,0);transition:opacity .5s ease;z-index:5;font-variant-numeric:tabular-nums}
 .hint{position:absolute;left:50%;bottom:calc(28*var(--u));transform:translateX(-50%);font-size:max(calc(10*var(--u)),11px);text-transform:uppercase;letter-spacing:.14em;color:#fff;display:flex;flex-direction:column;align-items:center;gap:8px;transition:opacity .4s;z-index:4}
@@ -237,6 +240,7 @@ footer.ft{background:var(--band-deep);color:#fff;padding:clamp(56px,7vw,96px) 0 
   <div class="scene" id="scene">
     <video id="clip" muted playsinline preload="auto" disablepictureinpicture disableremoteplayback tabindex="-1" aria-hidden="true"
       poster="media/poster.jpg?v=3"></video>
+    <canvas id="clipc" aria-hidden="true"></canvas>
     <div class="giant" id="giant" aria-hidden="true"><span data-i18n="giant">Xizmatlarimiz</span></div>
     <div class="readout" id="readout" aria-hidden="true"><span id="kmh">00</span> <span data-i18n="kmh">KM/SOAT</span></div>
     <div class="hint" id="hint" aria-hidden="true"><span data-i18n="hint">Pastga aylantiring</span><i></i></div>
@@ -413,8 +417,8 @@ footer.ft{background:var(--band-deep);color:#fff;padding:clamp(56px,7vw,96px) 0 
    CONFIG: edit company facts here
    ========================================================= */
 const CONFIG = {
-  video1080: "media/hero-1080.mp4?v=3",
-  video720:  "media/hero-720.mp4?v=3",
+  video1080: "media/hero-1080.mp4?v=4",
+  video720:  "media/hero-720.mp4?v=4",
   // Real figures go here (null shows "—"). Example: years: "8+"
   stats: { years: null, cargo: null, partners: "34+" },
   // Where the contact form posts JSON. Empty = opens the visitor's e-mail app addressed to info@uzll.uz
@@ -599,6 +603,7 @@ addEventListener("keydown", e => { if (e.key === "Escape") openMenu(false); });
    ========================================================= */
 let A = 2.4;                 // viewports for the clip
 const track = $("#track"), scene = $("#scene"), video = $("#clip");
+const canvas = $("#clipc"), ctx = canvas.getContext("2d");
 const giant = $("#giant"), strip = $("#strip"), readout = $("#readout"), kmhEl = $("#kmh"), hint = $("#hint");
 const cards = $$(".card");
 const PHONE_MQ = matchMedia("(max-width:767px), (orientation:portrait)");
@@ -625,6 +630,8 @@ function layout(){
   }
   video.style.width = w + "px"; video.style.height = h + "px";
   video.style.transform = `translate3d(${left}px,${top}px,0)`;
+  canvas.style.width = w + "px"; canvas.style.height = h + "px";
+  canvas.style.transform = video.style.transform;
   const edge = top + 0.448 * h;
   scene.style.setProperty("--edge-px", edge + "px");
   scene.style.setProperty("--line-px", (top + 0.9 * h) + "px");
@@ -642,6 +649,16 @@ function seek(){
   }
 }
 video.addEventListener("seeked", seek);
+/* Mirror the video into a canvas so its colours match the CSS band exactly */
+function paint(){
+  if (video.readyState < 2 || !video.videoWidth) return;
+  try {
+    if (canvas.width !== video.videoWidth){ canvas.width = video.videoWidth; canvas.height = video.videoHeight; }
+    ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+    scene.classList.add("cv");
+  } catch(e){ scene.classList.remove("cv"); }
+}
+["seeked","loadeddata"].forEach(ev => video.addEventListener(ev, paint));
 
 function update(y, now, ease = true){
   const q = clamp(y / (A * vh));
