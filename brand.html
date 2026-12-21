@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UZLL brend-book</title>
+<meta name="claude:search" content="Brand book for a Tashkent freight and customs company: logo usage, onyx black, gold and silver colour palette with HEX, RGB and CMYK values, colour proportions, typography, interface and video colour rules, with do and don't examples. Dark onyx pages with gold accents, in Uzbek.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<style>
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{--onyx:#131215;--graphite:#1e1d21;--carbon:#2a292e;--gold:#d9a441;--gold-light:#f2c35b;--gold-deep:#8c6414;--silver:#b8b8bc;--silver-light:#e6e6e8;--steel:#6e6e73;--paper:#f6f5f2;
+  --f:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:var(--onyx);color:#f4f3f0;font:17px/1.5 var(--f);letter-spacing:-.011em;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:var(--gold)}
+.w{max-width:1160px;margin:0 auto;padding:0 clamp(18px,4vw,44px)}
+header{position:sticky;top:0;z-index:5;background:rgba(19,18,21,.72);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(255,255,255,.08)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+header b{font-weight:600;font-size:14px}
+header nav{display:flex;gap:18px;font-size:13px;overflow-x:auto;white-space:nowrap}
+header nav a{color:rgba(255,255,255,.75);text-decoration:none}
+header nav a:hover{color:var(--gold)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:clamp(56px,8vw,110px) 0 clamp(40px,6vw,80px);position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;right:5%;top:10%;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(217,164,65,.38),rgba(217,164,65,0) 65%);z-index:-1}
+.hero img{width:100%;max-width:460px;justify-self:center}
+h1{font-size:clamp(44px,6.4vw,84px);line-height:1.03;letter-spacing:-.045em;font-weight:700}
+h1 span{color:var(--gold)}
+.lede{color:rgba(255,255,255,.66);font-size:clamp(17px,1.5vw,21px);max-width:44ch;margin-top:18px}
+section{padding:clamp(56px,7vw,96px) 0;border-top:1px solid rgba(255,255,255,.08)}
+h2{font-size:clamp(32px,4vw,52px);line-height:1.06;letter-spacing:-.04em;font-weight:700;margin-bottom:12px}
+h3{font-size:20px;letter-spacing:-.02em;font-weight:600;margin-bottom:6px}
+.sub{color:rgba(255,255,255,.6);max-width:62ch;margin-bottom:36px}
+.grid{display:grid;gap:16px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:var(--graphite);border:1px solid rgba(255,255,255,.07);border-radius:24px;padding:24px}
+.sw{border-radius:24px;overflow:hidden;background:var(--graphite);border:1px solid rgba(255,255,255,.07)}
+.sw .c{height:150px;display:flex;align-items:flex-end;padding:16px;font-weight:600;font-size:14px}
+.sw .t{padding:16px 18px 20px;font-size:13px;color:rgba(255,255,255,.62);display:grid;gap:3px}
+.sw .t b{color:#fff;font-size:16px;letter-spacing:-.015em}
+.sw code{font:13px ui-monospace,"SF Mono",Menlo,monospace;color:#fff}
+.bar{display:flex;height:64px;border-radius:18px;overflow:hidden;margin:8px 0 14px}
+.bar div{display:flex;align-items:center;padding:0 16px;font-size:13px;font-weight:600}
+ul.rules{list-style:none;display:grid;gap:10px}
+ul.rules li{padding-left:28px;position:relative;color:rgba(255,255,255,.8)}
+ul.rules li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;border-radius:50%;background:var(--gold)}
+ul.no li::before{background:none;border:2px solid #ff6b5e;width:12px;height:12px}
+.type .big{font-size:clamp(40px,5vw,68px);font-weight:700;letter-spacing:-.045em;line-height:1.05}
+.type .mid{font-size:28px;font-weight:600;letter-spacing:-.03em}
+.type p{color:rgba(255,255,255,.66)}
+.spec{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;font-size:14px;margin-top:16px}
+.spec dt{color:var(--gold)}
+.ui{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px}
+.b1{background:var(--gold);color:var(--onyx)}
+.b2{border:1px solid rgba(217,164,65,.55);background:rgba(217,164,65,.12);color:#fff}
+.b3{background:rgba(255,255,255,.1);color:#fff}
+.glass{position:relative;height:200px;border-radius:24px;overflow:hidden;background:linear-gradient(120deg,var(--onyx),var(--carbon))}
+.glass::before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;left:12%;top:18%;background:var(--gold)}
+.glass::after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;right:16%;bottom:-20px;background:var(--silver)}
+.glass .p{position:absolute;inset:34px 30px;z-index:1;border-radius:20px;background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.04));-webkit-backdrop-filter:saturate(120%) blur(22px);backdrop-filter:saturate(120%) blur(22px);border:1px solid rgba(217,164,65,.28);padding:18px;font-size:14px;color:rgba(255,255,255,.85)}
+.vid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.vid div{border-radius:18px;padding:14px;background:var(--graphite);font-size:13px;color:rgba(255,255,255,.7)}
+.vid i{display:flex;gap:6px;margin-bottom:10px}
+.vid i span{flex:1;height:34px;border-radius:10px}
+.logo-bg{display:grid;place-items:center;border-radius:24px;height:220px;padding:24px}
+.logo-bg img{max-height:170px;width:auto}
+footer{padding:40px 0 60px;color:rgba(255,255,255,.5);font-size:13px;border-top:1px solid rgba(255,255,255,.08)}
+@media(max-width:900px){.hero,.g2{grid-template-columns:1fr}.g4,.g3,.vid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.g4,.g3,.vid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="w"><b>UZLL brend-book</b><nav><a href="#logo">Logo</a><a href="#ranglar">Ranglar</a><a href="#nisbat">Nisbat</a><a href="#shrift">Shrift</a><a href="#interfeys">Interfeys</a><a href="#video">Video</a><a href="#qoidalar">Qoidalar</a></nav></div></header>
+<main class="w">
+  <div class="hero">
+    <div>
+      <h1>Qora, <span>oltin</span> va kumush</h1>
+      <p class="lede">UZ LEGAL LOGISTIC brendi logodagi uchta materialga tayanadi: chuqur qora fon, sayqallangan oltin va metall kumush. Sayt, video, ijtimoiy tarmoqlar va bosma materiallar shu qoidalar bilan bezatiladi.</p>
+    </div>
+    <img src="img/logo-night.webp" alt="UZ LEGAL LOGISTIC logosi" width="900" height="776">
+  </div>
+
+  <section id="logo">
+    <h2>Logo</h2>
+    <p class="sub">Logo rangini, shaklini va proporsiyasini o'zgartirmang. Atrofida kamida "Z" harfi balandligicha bo'sh joy qoldiring. Raqamli formatda eni 96 px dan, bosmada 25 mm dan kichik bo'lmasin.</p>
+    <div class="grid g3">
+      <div><div class="logo-bg" style="background:var(--onyx);border:1px solid rgba(255,255,255,.1)"><img src="img/logo-night.webp" alt="" width="900" height="776"></div><h3 style="margin-top:14px">Asosiy: qora fonda</h3><p class="sub" style="margin:0">Oniks (#131215) yoki grafit fonda. Eng kuchli ko'rinish.</p></div>
+      <div><div class="logo-bg" style="background:#fff"><img src="img/logo-day.webp" alt="" width="900" height="788"></div><h3 style="margin-top:14px">Ikkinchi: oq fonda</h3><p class="sub" style="margin:0">Oq yoki qog'oz (#F6F5F2) fonda, sayt menyusida.</p></div>
+      <div><div class="logo-bg" style="background:var(--gold)"><img src="img/logo-night.webp" alt="" width="900" height="776" style="opacity:.25;filter:grayscale(1)"></div><h3 style="margin-top:14px">Ruxsat etilmaydi</h3><p class="sub" style="margin:0">Oltin, rangli yoki rasmli band fonda, xiralashtirilgan yoki bo'yalgan holda.</p></div>
+    </div>
+  </section>
+
+  <section id="ranglar">
+    <h2>Rang palitrasi</h2>
+    <p class="sub">Ranglar logodan o'lchab olingan. Asosiy uchlik: oniks, oltin, kumush. Qolganlari ularning ochroq va to'qroq tuslari.</p>
+    <div class="grid g4" id="sw"></div>
+  </section>
+
+  <section id="nisbat">
+    <h2>Rang nisbati</h2>
+    <p class="sub">Oltin urg'u rangidir: u ko'z tushishi kerak bo'lgan joyda, sahifaning o'ndan bir qismidan ko'p bo'lmagan qismida ishlatiladi.</p>
+    <div class="bar"><div style="flex:60;background:var(--onyx);border:1px solid rgba(255,255,255,.1);border-radius:18px 0 0 18px">60% Oniks yoki oq</div><div style="flex:30;background:var(--silver);color:var(--onyx)">30% Kumush, grafit</div><div style="flex:10;background:var(--gold);color:var(--onyx)">10%</div></div>
+    <div class="grid g2">
+      <div class="card"><h3>Kunduzgi sahifa</h3><p class="sub" style="margin:0">Fon qog'oz (#F6F5F2), kartalar oq, matn oniks. Oltin faqat tugma, belgi va sarlavhadagi bitta so'zda. Och fonda matn uchun to'q oltin (#8C6414).</p></div>
+      <div class="card"><h3>Tungi sahifa</h3><p class="sub" style="margin:0">Fon #0B0B0C, kartalar grafit (#1E1D21), matn #F4F3F0. Urg'u oddiy oltin (#D9A441).</p></div>
+    </div>
+  </section>
+
+  <section id="shrift" class="type">
+    <h2>Shrift</h2>
+    <p class="sub">Apple qurilmalarida tizim shrifti SF Pro, qolganlarida Inter. Sarlavhalar jumla registrida (katta harflar bilan emas), zich harf oralig'i bilan.</p>
+    <div class="grid g2">
+      <div class="card"><div class="big">Toshkentdan dunyoga</div><dl class="spec"><dt>Sarlavha</dt><dd>Bold 700, harf oralig'i −4,5%, qator 1,05</dd><dt>O'lcham</dt><dd>40–84 px</dd></dl></div>
+      <div class="card"><div class="mid">Bojxona rasmiylashtiruvi</div><p style="margin-top:10px">Asosiy matn 17 px, qator oralig'i 1,47, rang kul (#6E6E73) yoki oq 66%.</p><dl class="spec"><dt>Kichik sarlavha</dt><dd>Semibold 600, 20–28 px</dd><dt>Matn</dt><dd>Regular 400, 15–21 px</dd><dt>Logo yozuvi</dt><dd>Faqat logoning o'zida, sayt matnida ishlatilmaydi</dd></dl></div>
+    </div>
+  </section>
+
+  <section id="interfeys">
+    <h2>Interfeys elementlari</h2>
+    <p class="sub">Shakllar yumaloq: kartalar 24–30 px, tugmalar to'liq yumaloq. Shaffof (glass) qatlam faqat rangli yoki rasmli fon ustida ishlatiladi.</p>
+    <div class="grid g2">
+      <div class="card"><h3>Tugmalar</h3><p class="sub" style="margin-bottom:16px">Oltin tugma ustida doim oniks matn. Bitta ekranda bittadan ortiq oltin tugma bo'lmasin.</p><div class="ui"><span class="btn b1">Ariza qoldirish</span><span class="btn b2">Xizmatlarimiz ›</span><span class="btn b3">Yopish</span></div></div>
+      <div class="card"><h3>Shaffof karta</h3><p class="sub" style="margin-bottom:16px">Oq 14% → 4% gradiyent, 22 px blur, oltin 28% chegara.</p><div class="glass"><div class="p">Avtomobil tashuvlari<br><span style="opacity:.7">Yevropa, MDH va Osiyo bo'ylab</span></div></div></div>
+    </div>
+  </section>
+
+  <section id="video">
+    <h2>Video va 3D sahna ranglari</h2>
+    <p class="sub">Saytdagi kran, konteyner va fura videosi brend ranglariga o'tkazildi. Yangi video va renderlarda ham shu jadvalga amal qiling.</p>
+    <div class="vid" id="vid"></div>
+  </section>
+
+  <section id="qoidalar">
+    <h2>Qoidalar</h2>
+    <div class="grid g2">
+      <div class="card"><h3>Qiling</h3><ul class="rules"><li>Asosiy fon: oniks yoki oq, ko'p bo'sh joy.</li><li>Oltin faqat urg'u: tugma, belgi, bitta kalit so'z.</li><li>Kumush metall detallar va ikkinchi darajali elementlar uchun.</li><li>Oltin ustida faqat oniks matn yozing.</li><li>Rasmlarda iliq, yorug' tonlar, qora-oltin uyg'unlik.</li></ul></div>
+      <div class="card"><h3>Qilmang</h3><ul class="rules no"><li>Ko'k, yashil, qizil kabi brenddan tashqari ranglar.</li><li>Oltin fonda oq matn (o'qilmaydi).</li><li>Oltinni katta maydonlarga yoyish yoki gradientga aylantirish.</li><li>Logoni cho'zish, bo'yash yoki soya qo'shish.</li><li>Sarlavhalarni to'liq katta harflar bilan yozish.</li></ul></div>
+    </div>
+  </section>
+</main>
+<footer><div class="w">© UZ LEGAL LOGISTIC · Brend-book, 1-versiya · <a href="./">Saytga qaytish</a></div></footer>
+<script>
+{
+  const SW = [
+    ["Oniks","Asosiy fon, matn","#131215","19 18 21","70 70 60 85","#fff"],
+    ["Oltin","Urg'u, tugmalar","#D9A441","217 164 65","0 30 80 10","#131215"],
+    ["Kumush","Metall detallar","#B8B8BC","184 184 188","0 0 2 30","#131215"],
+    ["Oq","Yorug' fon, kartalar","#FFFFFF","255 255 255","0 0 0 0","#131215"],
+    ["Grafit","Tungi kartalar","#1E1D21","30 29 33","70 65 55 80","#fff"],
+    ["Och oltin","Qorong'ida urg'u","#F2C35B","242 195 91","0 20 70 0","#131215"],
+    ["To'q oltin","Och fonda matn","#8C6414","140 100 20","20 45 100 35","#fff"],
+    ["Qog'oz","Sahifa foni","#F6F5F2","246 245 242","2 2 4 0","#131215"]
+  ];
+  document.getElementById("sw").innerHTML = SW.map(([n,u,h,r,c,t]) =>
+    `<div class="sw"><div class="c" style="background:${h};color:${t}">${n}</div><div class="t"><b>${n}</b><span>${u}</span><code>${h}</code><span>RGB ${r}</span><span>CMYK ${c}</span></div></div>`).join("");
+  const V = [
+    ["Zamin (yer)","#2F6BB5","#131215","Ko'k → oniks"],
+    ["Kran","#1E9AA6","#D9A441","Firuza → oltin"],
+    ["Fura kabinasi","#18181A","#D9A441","Qora → oltin"],
+    ["Konteyner (to'q ko'k)","#1E3A7A","#A8792A","Ko'k → to'q oltin"],
+    ["Konteyner (to'q sariq)","#C33F0E","#B8B8BC","To'q sariq → kumush"],
+    ["Tirkama, kumush konteyner","#B8B8BC","#B8B8BC","O'zgarishsiz"],
+    ["Shassi, g'ildirak","#1A1A1C","#1A1A1C","O'zgarishsiz"],
+    ["Osmon (fon)","#FFFFFF","#FFFFFF","O'zgarishsiz"]
+  ];
+  document.getElementById("vid").innerHTML = V.map(([n,a,b,d]) =>
+    `<div><i><span style="background:${a};border:1px solid rgba(255,255,255,.1)"></span><span style="background:${b};border:1px solid rgba(255,255,255,.1)"></span></i><b style="color:#fff">${n}</b><br>${d}</div>`).join("");
+}
+</script>
+</body>
+</html>
